@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Fil de Minuit</title>
+<meta name="claude:search" content="Page de présentation de la chaîne Le Fil de Minuit, des Shorts d'histoires et de légendes d'horreur racontées en voix off sur des illustrations à la plume. Elle donne aussi les règles de confidentialité et les conditions d'utilisation de l'outil de publication de la chaîne. Style papier ancien, encre noire et rouge sang.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sobre, un conte gothique lu à la chandelle.
+   IDEA: une page de vieux registre, papier jauni, encre noire.
+   PICTURE: une lune rouge qui coule au-dessus d'un fil tendu, en SVG.
+   COLOUR and TYPE: papier #efe4cc, encre #1b1612, rouge sang #8f1414 ; EB Garamond.
+   LAYOUT: une colonne de lecture, image en tête, sections Confidentialité et Conditions. */
+:root{color-scheme:light dark;--bg:light-dark(#efe4cc,#14100d);--ink:light-dark(#1b1612,#e9dec6);--mute:light-dark(#5b4f43,#b3a68f);--red:light-dark(#8f1414,#c83a2a);--line:light-dark(#cdbd9c,#3a3029)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:720px;margin:0 auto}
+header{text-align:center;border-bottom:1px solid var(--line)}
+svg.moon{width:min(340px,80vw);height:auto;display:block;margin:0 auto 12px}
+h1{font-size:clamp(36px,7vw,52px);line-height:1.05;margin:0 0 8px;font-weight:600;text-wrap:balance}
+h2{font-size:28px;line-height:1.1;margin:0 0 12px;font-weight:600}
+.sub{color:var(--mute);font-style:italic;margin:0}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;margin-top:20px}
+nav a,a{color:var(--red)}
+section{border-bottom:1px solid var(--line)}
+footer{color:var(--mute);font-size:15px;text-align:center}
+@media(prefers-reduced-motion:no-preference){.drip{animation:d 6s ease-in-out infinite}@keyframes d{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.25)}}}
+.drip{transform-origin:top;transform-box:fill-box}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<svg class="moon" viewBox="0 0 340 200" role="img" aria-label="Une lune rouge qui coule au-dessus d'un fil">
+<circle cx="170" cy="80" r="58" fill="var(--red)"/>
+<circle cx="150" cy="66" r="10" fill="#000" opacity=".18"/><circle cx="190" cy="96" r="6" fill="#000" opacity=".18"/>
+<path class="drip" d="M140 130 q4 30 0 44 q-4 8 -8 0 q-3 -14 1 -46z" fill="var(--red)"/>
+<path class="drip" d="M196 132 q3 20 0 30 q-3 6 -6 0 q-2 -10 1 -31z" fill="var(--red)"/>
+<path d="M0 150 Q170 120 340 150" stroke="var(--ink)" stroke-width="2" fill="none"/>
+<g stroke="var(--ink)" stroke-width="1" opacity=".5"><path d="M20 190 l12 -40 M60 190 l12 -40 M100 190 l12 -40 M240 190 l12 -40 M280 190 l12 -40 M320 190 l12 -40"/></g>
+</svg>
+<h1>Le Fil de Minuit</h1>
+<p class="sub">Légendes, disparitions et histoires vraies, racontées à voix basse.</p>
+<nav><a href="#chaine">La chaîne</a><a href="#confidentialite">Confidentialité</a><a href="#conditions">Conditions d'utilisation</a></nav>
+</div></header>
+
+<section id="chaine" class="band"><div class="wrap">
+<h2>La chaîne</h2>
+<p>Le Fil de Minuit publie chaque jour un Short d'horreur : une légende venue d'ailleurs, une disparition réelle ou une fiction, racontée par une vraie voix sur des illustrations à la plume.</p>
+<p>On la retrouve sur YouTube (<a href="https://www.youtube.com/@lefildeminuit">@lefildeminuit</a>), Instagram, Facebook, Threads et TikTok. Les illustrations sont générées par IA et signalées comme telles sur chaque plateforme.</p>
+<p>Pour publier ses propres vidéos sur ses propres comptes, la chaîne utilise un petit outil automatique. Ce n'est pas un service ouvert au public : il n'a ni inscription ni autres utilisateurs.</p>
+</div></section>
+
+<section id="confidentialite" class="band"><div class="wrap">
+<h2>Règles de confidentialité</h2>
+<p>Dernière mise à jour : 10 décembre 2026.</p>
+<p>L'outil de publication du Fil de Minuit se connecte uniquement aux comptes de la chaîne (YouTube, Meta, Threads, TikTok), avec l'accord de leur propriétaire, pour envoyer les vidéos, publier leur légende et lire leurs statistiques (vues, mentions J'aime, commentaires).</p>
+<p>Il ne collecte aucune donnée personnelle sur les spectateurs, ne vend ni ne partage aucune donnée, et ne fait pas de publicité ciblée. Les jetons d'accès sont stockés chiffrés dans des secrets privés et ne servent qu'à publier sur les comptes de la chaîne.</p>
+<p>Les commentaires publics restent sur les plateformes et sont soumis à leurs propres règles de confidentialité. Pour toute question, ou pour demander la suppression d'une donnée, il suffit d'écrire via la page « À propos » de la chaîne YouTube.</p>
+</div></section>
+
+<section id="conditions" class="band"><div class="wrap">
+<h2>Conditions d'utilisation</h2>
+<p>Les vidéos du Fil de Minuit sont proposées pour le divertissement. Les légendes et les fictions sont présentées comme telles. Les faits réels sont vérifiés et traités sans gore ni sensationnalisme.</p>
+<p>L'outil de publication ne sert qu'à la chaîne elle-même. Il respecte les conditions d'utilisation et les règles de chaque plateforme. La musique est créditée dans chaque légende (Kevin MacLeod, licence CC BY 4.0) et les bruitages proviennent de Freesound (CC0).</p>
+<p>Le contenu peut évoluer. Ces conditions peuvent être mises à jour, avec la date indiquée plus haut.</p>
+</div></section>
+
+<footer class="band">Le Fil de Minuit · 2026</footer>
+</body>
+</html>
